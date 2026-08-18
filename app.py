@@ -70,7 +70,6 @@ with st.sidebar:
     """)
     st.markdown("---")
     st.caption("Built with Streamlit · Gemini · Groq")
-    st.caption("MirAI School of Technology — Capstone Project")
 
 # ---------------------------------------------------------------------------
 # Hero header
