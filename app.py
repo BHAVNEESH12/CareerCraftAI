@@ -70,6 +70,7 @@ with st.sidebar:
     """)
     st.markdown("---")
     st.caption("Built with Streamlit · Gemini · Groq")
+    st.caption("By Bhavneesh Beniwal")
 
 # ---------------------------------------------------------------------------
 # Hero header
