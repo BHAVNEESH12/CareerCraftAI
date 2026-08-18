@@ -1,0 +1,32 @@
+role,topic,resource_title,resource_type,language,url
+Web Development,HTML & CSS,HTML CSS Full Course - freeCodeCamp,Video Course,English,https://www.youtube.com/c/freecodecamp
+Web Development,JavaScript,JavaScript Full Course - CodeWithHarry,Video Course,Hindi,https://www.youtube.com/c/CodeWithHarry
+Web Development,React,React Official Docs,Documentation,English,https://react.dev
+Web Development,Node.js,Node.js Crash Course - Traversy Media,Video Course,English,https://www.youtube.com/c/TraversyMedia
+Web Development,Git & GitHub,Git and GitHub for Beginners,Video Course,Hindi,https://www.youtube.com/c/CodeWithHarry
+Data Science,Python Basics,Python for Data Science - Kaggle Learn,Interactive Course,English,https://www.kaggle.com/learn
+Data Science,Pandas & NumPy,Pandas Tutorial - Corey Schafer,Video Course,English,https://www.youtube.com/c/Coreyms
+Data Science,Statistics,StatQuest with Josh Starmer,Video Course,English,https://www.youtube.com/c/joshstarmer
+Data Science,Machine Learning,Machine Learning - Andrew Ng (Coursera),Video Course,English,https://www.coursera.org/learn/machine-learning
+Data Science,SQL,SQL for Data Analysis - Mode Analytics,Interactive Course,English,https://mode.com/sql-tutorial
+Data Analyst,Excel,Excel for Data Analysis - freeCodeCamp,Video Course,English,https://www.youtube.com/c/freecodecamp
+Data Analyst,SQL,SQL Tutorial - Apna College,Video Course,Hindi,https://www.youtube.com/c/ApnaCollegeOfficial
+Data Analyst,Power BI,Power BI Full Course - Simplilearn,Video Course,English,https://www.youtube.com/c/SimplilearnOfficial
+Data Analyst,Data Visualization,Storytelling with Data - Book,Book,English,https://www.storytellingwithdata.com
+Android Development,Kotlin Basics,Kotlin Full Course - Android Developers,Documentation,English,https://developer.android.com/kotlin
+Android Development,Jetpack Compose,Jetpack Compose Tutorial,Documentation,English,https://developer.android.com/jetpack/compose
+Android Development,App Architecture,Android Architecture Components,Documentation,English,https://developer.android.com/topic/architecture
+DevOps Engineer,Linux Basics,Linux Command Line - freeCodeCamp,Video Course,English,https://www.youtube.com/c/freecodecamp
+DevOps Engineer,Docker,Docker Tutorial - TechWorld with Nana,Video Course,English,https://www.youtube.com/c/TechWorldwithNana
+DevOps Engineer,Kubernetes,Kubernetes for Beginners - CNCF,Video Course,English,https://www.youtube.com/c/CloudNativeComputingFoundation
+DevOps Engineer,CI/CD,GitHub Actions Docs,Documentation,English,https://docs.github.com/actions
+Backend Development,Node & Express,Node.js and Express Course - freeCodeCamp,Video Course,English,https://www.youtube.com/c/freecodecamp
+Backend Development,Databases,Database Design Course,Video Course,English,https://www.youtube.com/c/freecodecamp
+Backend Development,System Design,System Design Primer - GitHub,Documentation,English,https://github.com/donnemartin/system-design-primer
+Backend Development,APIs,REST API Design - Postman Learning,Documentation,English,https://learning.postman.com
+UI/UX Design,Design Fundamentals,Figma for Beginners,Video Course,English,https://www.youtube.com/c/DesignCourse
+UI/UX Design,User Research,Google UX Design Certificate,Interactive Course,English,https://www.coursera.org/professional-certificates/google-ux-design
+UI/UX Design,Prototyping,Figma Official Tutorials,Documentation,English,https://help.figma.com
+Cybersecurity,Networking Basics,Networking Fundamentals - Professor Messer,Video Course,English,https://www.professormesser.com
+Cybersecurity,Ethical Hacking,Ethical Hacking Course - CodeWithHarry,Video Course,Hindi,https://www.youtube.com/c/CodeWithHarry
+Cybersecurity,CTF Practice,TryHackMe,Interactive Platform,English,https://tryhackme.com

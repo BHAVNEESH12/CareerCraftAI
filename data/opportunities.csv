@@ -1,0 +1,21 @@
+id,title,company,type,location,stipend_salary,required_skills,duration,apply_link,latitude,longitude
+1,Frontend Developer Intern,PixelForge Labs,Internship,Remote,"₹15,000/month","HTML, CSS, JavaScript, React",3 months,https://example.com/careers/pixelforge-frontend,28.6139,77.2090
+2,Backend Developer Intern,ServerStack Technologies,Internship,Bengaluru,"₹20,000/month","Node.js, Express, MongoDB, REST APIs",6 months,https://example.com/careers/serverstack-backend,12.9716,77.5946
+3,Data Analyst Intern,InsightMetrics,Internship,Remote,"₹12,000/month","Excel, SQL, Power BI, Data Visualization",3 months,https://example.com/careers/insightmetrics-analyst,28.6139,77.2090
+4,Machine Learning Intern,NeuralWorks AI,Internship,Hyderabad,"₹25,000/month","Python, Pandas, Scikit-learn, Statistics",6 months,https://example.com/careers/neuralworks-ml,17.3850,78.4867
+5,Junior Android Developer,AppCraft Studios,Full-time,Pune,"₹4.5 LPA","Kotlin, Jetpack Compose, Android SDK",Full-time,https://example.com/careers/appcraft-android,18.5204,73.8567
+6,DevOps Intern,CloudNine Systems,Internship,Remote,"₹18,000/month","Linux, Docker, CI/CD, Git",4 months,https://example.com/careers/cloudnine-devops,28.6139,77.2090
+7,UI/UX Design Intern,Studio Formless,Internship,Delhi,"₹10,000/month","Figma, User Research, Prototyping",3 months,https://example.com/careers/formless-uiux,28.7041,77.1025
+8,Full Stack Developer,BrightPath Software,Full-time,Gurugram,"₹6 LPA","React, Node.js, MongoDB, System Design",Full-time,https://example.com/careers/brightpath-fullstack,28.4595,77.0266
+9,Data Science Intern,QuantEdge Analytics,Internship,Remote,"₹22,000/month","Python, Machine Learning, SQL, Statistics",6 months,https://example.com/careers/quantedge-datascience,28.6139,77.2090
+10,Cybersecurity Analyst Intern,SecureNet Solutions,Internship,Mumbai,"₹16,000/month","Networking, Ethical Hacking, Linux",3 months,https://example.com/careers/securenet-cyber,19.0760,72.8777
+11,Software Engineer Trainee,CodeVertex Pvt Ltd,Full-time,Noida,"₹5 LPA","Java, DSA, System Design, SQL",Full-time,https://example.com/careers/codevertex-trainee,28.5355,77.3910
+12,Product Design Intern,LoopUX Studio,Internship,Remote,"₹8,000/month","Figma, Wireframing, Design Systems",2 months,https://example.com/careers/loopux-productdesign,28.6139,77.2090
+13,Backend Engineer,Finlytics Corp,Full-time,Bengaluru,"₹8 LPA","Python, Django, PostgreSQL, AWS",Full-time,https://example.com/careers/finlytics-backend,12.9716,77.5946
+14,Data Analyst,RetailSense Analytics,Full-time,Chennai,"₹5.5 LPA","SQL, Power BI, Excel, Python",Full-time,https://example.com/careers/retailsense-analyst,13.0827,80.2707
+15,Frontend Engineer,DesignFlow Inc,Full-time,Remote,"₹7 LPA","React, TypeScript, Tailwind CSS",Full-time,https://example.com/careers/designflow-frontend,28.6139,77.2090
+16,ML Research Intern,DeepMind Labs India,Internship,Bengaluru,"₹30,000/month","Python, PyTorch, Deep Learning, Research",6 months,https://example.com/careers/deepmindlabs-mlresearch,12.9716,77.5946
+17,Cloud Engineer Intern,SkyOps Technologies,Internship,Remote,"₹17,000/month","AWS, Docker, Kubernetes, Linux",4 months,https://example.com/careers/skyops-cloud,28.6139,77.2090
+18,QA/Test Engineer Intern,BugHunters QA,Internship,Pune,"₹9,000/month","Manual Testing, Selenium, SQL",3 months,https://example.com/careers/bughunters-qa,18.5204,73.8567
+19,Mobile App Developer,FlutterForge Apps,Full-time,Hyderabad,"₹6.5 LPA","Flutter, Dart, Firebase, REST APIs",Full-time,https://example.com/careers/flutterforge-mobile,17.3850,78.4867
+20,Growth & Analytics Intern,ScaleUp Ventures,Internship,Remote,"₹14,000/month","Excel, SQL, A/B Testing, Analytics",3 months,https://example.com/careers/scaleup-growth,28.6139,77.2090

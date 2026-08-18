@@ -1,0 +1,16 @@
+# secrets — never commit real keys
+.env
+.streamlit/secrets.toml
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os
+.DS_Store
+Thumbs.db
+
+# streamlit
+.streamlit/cache/
