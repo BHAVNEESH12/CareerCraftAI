@@ -12,27 +12,10 @@ project (MirAI School of Technology).
 [![Groq](https://img.shields.io/badge/AI-Groq%20LPU-F55036?style=flat-square)](https://groq.com)
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)]()
 
-**🔴 Live demo:** _your-deployed-app-link-here_
-
-```bash
-$ streamlit run app.py
-
-  You can now view your Streamlit app in your browser.
-
-  Local URL:   http://localhost:8501
-  Network URL: http://192.168.1.4:8501
-
-$ git log --oneline -6
-c3f7a11 fix(api-manager): raise max_output_tokens, roadmap was truncating mid-JSON
-a1c2e9f feat(mock-interview): add whisper transcription + report pdf
-7b3d1aa feat(ats-scanner): st.data_editor keyword checklist + score delta
-4f0e6c2 feat(roadmap): open-ended goal support + resource fallback links
-9d8a2b1 feat(api-manager): 4-key gemini/groq fallback chain
-1a0c3d4 chore: initial streamlit scaffold
-```
+**🔴 Live demo:** https://yourcareercraftai.streamlit.app/
 
 📎 See [`DESIGN.md`](DESIGN.md) for the full system architecture, data flow, and
-API integration strategy (Capstone Rubric Section 6).
+API integration strategy.
 
 ---
 
