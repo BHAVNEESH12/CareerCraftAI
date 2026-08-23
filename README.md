@@ -1,8 +1,8 @@
-# 🚀 CareerCraft AI
+# 🚀 Your CareerCraft AI
 
 **From classroom to placement — everything in one place.**
 
-CareerCraft AI is a Streamlit app that covers a college student's entire
+Your CareerCraft AI is a Streamlit app that covers a college student's entire
 career-prep journey — from building a roadmap, to a resume, an ATS score
 check, a mock interview, and job matching. This is my B.Tech capstone
 project (MirAI School of Technology).
